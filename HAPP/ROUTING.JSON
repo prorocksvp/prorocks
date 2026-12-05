@@ -2,21 +2,21 @@
   "Name": "ProRocks routing",
   "GlobalProxy": "true",
   "UseChunkFiles": "true",
-  "RemoteDns": "76.76.2.11",
+  "RemoteDns": "185.95.218.42",
   "DomesticDns": "77.88.8.8",
   "RemoteDNSType": "DoH",
-  "RemoteDNSDomain": "https://freedns.controld.com/p0",
-  "RemoteDNSIP": "76.76.2.11",
+  "RemoteDNSDomain": "https://dns.digitale-gesellschaft.ch/dns-query",
+  "RemoteDNSIP": "185.95.218.42",
   "DomesticDNSType": "DoH",
   "DomesticDNSDomain": "https://77.88.8.8/dns-query",
   "DomesticDNSIP": "77.88.8.8",
   "Geositeurl": "https://cdn.jsdelivr.net/gh/prorocksvp/prorocks@main/release/geosite.dat",
   "Geoipurl": "https://cdn.jsdelivr.net/gh/prorocksvp/prorocks@main/release/geoip.dat",
-  "LastUpdated": "1796067702",
+  "LastUpdated": "1796480465",
   "DnsHosts": {
     "lkfl2.nalog.ru": "213.24.64.175",
     "lknpd.nalog.ru": "213.24.64.181",
-    "freedns.controld.com": "76.76.2.11"
+    "dns.digitale-gesellschaft.ch": "185.95.218.42"
   },
   "RouteOrder": "block-proxy-direct",
   "DirectSites": [
