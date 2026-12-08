@@ -2,11 +2,11 @@
   "Name": "ProRocks routing",
   "GlobalProxy": "true",
   "UseChunkFiles": "true",
-  "RemoteDns": "185.95.218.42",
+  "RemoteDns": "158.64.1.29",
   "DomesticDns": "77.88.8.8",
   "RemoteDNSType": "DoH",
-  "RemoteDNSDomain": "https://dns.digitale-gesellschaft.ch/dns-query",
-  "RemoteDNSIP": "185.95.218.42",
+  "RemoteDNSDomain": "https://dnspub.restena.lu/dns-query",
+  "RemoteDNSIP": "158.64.1.29",
   "DomesticDNSType": "DoH",
   "DomesticDNSDomain": "https://77.88.8.8/dns-query",
   "DomesticDNSIP": "77.88.8.8",
@@ -16,7 +16,7 @@
   "DnsHosts": {
     "lkfl2.nalog.ru": "213.24.64.175",
     "lknpd.nalog.ru": "213.24.64.181",
-    "dns.digitale-gesellschaft.ch": "185.95.218.42"
+    "dnspub.restena.lu": "158.64.1.29"
   },
   "RouteOrder": "block-proxy-direct",
   "DirectSites": [
