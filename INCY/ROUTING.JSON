@@ -8,16 +8,15 @@
   "RemoteDNSDomain": "https://dnspub.restena.lu/dns-query",
   "RemoteDNSIP": "158.64.1.29",
   "DomesticDNSType": "DoH",
-  "DomesticDNSDomain": "https://common.dot.dns.yandex.net/dns-query",
+  "DomesticDNSDomain": "https://77.88.8.8/dns-query",
   "DomesticDNSIP": "77.88.8.8",
   "Geositeurl": "https://cdn.jsdelivr.net/gh/prorocksvp/prorocks@main/release/geosite.dat",
   "Geoipurl": "https://cdn.jsdelivr.net/gh/prorocksvp/prorocks@main/release/geoip.dat",
-  "LastUpdated": "1796729298",
+  "LastUpdated": "1796733352",
   "DnsHosts": {
     "lkfl2.nalog.ru": "213.24.64.175",
     "lknpd.nalog.ru": "213.24.64.181",
-    "dnspub.restena.lu": "158.64.1.29",
-    "common.dot.dns.yandex.net": "77.88.8.8"
+    "dnspub.restena.lu": "158.64.1.29"
   },
   "RouteOrder": "block-proxy-direct",
   "DirectSites": [
